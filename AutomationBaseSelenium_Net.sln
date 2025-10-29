@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutomationBaseSelenium_Net", "AutomationBaseSelenium_Net\AutomationBaseSelenium_Net.csproj", "{504F76B3-8B9E-43CF-8E7F-526D4F6F1668}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestAplicationWebCucumber_Net", "TestAplicationWebCucumber_Net\TestAplicationWebCucumber_Net.csproj", "{A27CEE2B-3403-4F10-8021-0FC417D55D78}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{504F76B3-8B9E-43CF-8E7F-526D4F6F1668}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{504F76B3-8B9E-43CF-8E7F-526D4F6F1668}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{504F76B3-8B9E-43CF-8E7F-526D4F6F1668}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{504F76B3-8B9E-43CF-8E7F-526D4F6F1668}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A27CEE2B-3403-4F10-8021-0FC417D55D78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A27CEE2B-3403-4F10-8021-0FC417D55D78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A27CEE2B-3403-4F10-8021-0FC417D55D78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A27CEE2B-3403-4F10-8021-0FC417D55D78}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {833E2B93-FB3E-4B6D-AFD0-393D3C1ABC9E}
+	EndGlobalSection
+EndGlobal
